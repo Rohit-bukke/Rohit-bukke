@@ -1,4 +1,4 @@
-<h1 align="center">Rohith Bukke</h1>
+<h1 align="center">Rohit Marthanda Naik Bukke</h1>
 
 <p align="center">
   Forward Deployed Engineer Intern @ ZestBotz Solutions<br/>
