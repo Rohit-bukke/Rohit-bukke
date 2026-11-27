@@ -1,138 +1,80 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1949e6,100:0a2a6b&height=220&section=header&text=Bukke%20Rohith%20Marthanda%20Naik&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20AI%20Intern%20Aspirant%20-%20Agentic%20AI%20LLMs%20and%20RAG%20Systems&descAlignY=58&descSize=16)
-
-<!-- Text fallback in case the banner image above fails to load -->
-<h1 align="center">Bukke Rohith Marthanda Naik</h1>
-<h3 align="center">ML / AI Intern Aspirant | Agentic AI, LLMs & RAG Systems</h3>
+<h1 align="center">Rohith Bukke</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🚀_ML%2FAI_Intern_Aspirant-1949e6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/🤖_Agentic_AI_%26_RAG-1949e6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/⚛️_Quantum_ML_Hackathon_Winner-1949e6?style=for-the-badge&logoColor=white" />
+  Forward Deployed Engineer Intern @ ZestBotz Solutions<br/>
+  Full-stack · Backend · SaaS architecture · AI workflow automation
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Rohit-bukke?label=Followers&style=for-the-badge&color=1949e6&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Repos-35%2B-1949e6?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/github/stars/Rohit-bukke?label=Stars&style=for-the-badge&color=1949e6&labelColor=0D1117" />
+  <a href="https://www.linkedin.com/in/rohit-marthanda-naik/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bukkerohithmarthandanaik@gmail.com"><img src="https://img.shields.io/badge/Email-0969da?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/rohit_marthanda_naik/"><img src="https://img.shields.io/badge/LeetCode-0969da?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
 ---
 
-## 👋 About Me
+## About
 
-```python
-rohith = {
-    "pronouns": "He / Him",
-    "role": "ML / AI Intern Aspirant",
-    "focus": "Agentic AI, LLMs & RAG Systems",
-    "education": "B.Tech CSE @ RGUKT RK Valley (CGPA: 8.48/10)",
-    "location": "Madanapalle, Andhra Pradesh, India 🇮🇳",
+Forward Deployed Engineer Intern focused on building scalable software products, multi-tenant SaaS platforms, and AI-powered workflows. I work across backend engineering, full-stack development, system architecture, and client-driven product development.
 
-    "currently_building": {
-        "rag_pipelines": "Qdrant + LLM Reranking",
-        "voice_agents": "Whisper + LangChain + Ollama",
-        "quantum_ml": "Variational Quantum Classifiers",
-        "backend": "FastAPI + WebSockets"
-    },
+Integrated B.Tech in Computer Science and Engineering at RGUKT RK Valley (2024 – Present), CGPA 8.48/10.
 
-    "fun_fact": "Won a Quantum Valley Hackathon by mixing qubits with cybersecurity 🏆"
-}
-```
+## Current Role
 
----
+**Forward Deployed Engineer Intern — ZestBotz Solutions**
 
-## 🧠 AI / ML & Agentic Technologies
+**SchoolOS — multi-tenant educational SaaS**
+- Built multi-tenant architecture with FastAPI backend services and a React 19 + TypeScript frontend.
+- Implemented attendance automation, gate-exit alerts, parent notifications, and student analytics.
+- Stack: PostgreSQL, MongoDB Atlas, Redis, Celery, Docker, Alembic.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG_Systems-1949e6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Semantic_Search-1949e6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Embeddings-1949e6?style=for-the-badge&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-1949e6?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/PGVector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agentic_AI-0a2a6b?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Quantum_ML-6f42c1?style=for-the-badge&logo=qiskit&logoColor=white" />
-</p>
+**ZestHR — internal HRMS**
+- Django-based HR platform with attendance regularization, leave workflows, and employee dashboards.
+- LOP payroll processing with automated PDF payslip generation, plus administrative controls.
 
----
+**Web and AI automation**
+- Next.js website optimization and SEO.
+- Explored workflow automation with LangChain, LangGraph, and n8n; evaluated cloud hosting and deployment options.
 
-## 🛠️ Tech Stack
+**Forward deployed engineering**
+- Worked directly with stakeholders to understand business workflows and translate them into technical specifications.
+- Contributed to development, deployment, and product iterations.
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,c,java&theme=dark" />
+## Technical Expertise
 
-**AI / ML & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white" />
-
-**Backend & Databases**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,mysql,mongodb&theme=dark" />
-
-**Tools & DevOps**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman&theme=dark" />
-
----
-
-## 🚀 Featured Projects
-
-| 🩺 [Medical Knowledge Retrieval Engine](https://github.com/Rohit-bukke/Medical-Knowledge-Retrieval-Engine-with-FastAPI) | 🎙️ [Real-Time Voice Q&A Assistant](https://github.com/Rohit-bukke/voice-qa-assistant) |
+| | |
 |---|---|
-| **RAG pipeline with LLM reranking** <br> End-to-end document ingestion, embedding generation, and semantic retrieval built on Qdrant, with LLM-based reranking to boost relevance. | **Real-time voice pipeline** <br> Whisper + LangChain + Ollama pipeline combining VAD, ASR, and LLM inference over FastAPI WebSockets for live conversation. |
-| `Python` `FastAPI` `RAG` `Qdrant` | `Whisper` `LangChain` `Ollama` `WebSockets` |
+| **Languages** | Python, JavaScript, TypeScript, SQL |
+| **Backend** | FastAPI, Django, REST APIs |
+| **Frontend** | React, Next.js, HTML, CSS |
+| **Databases** | PostgreSQL, MongoDB, Redis |
+| **Infrastructure** | Docker, Linux, Git, Celery, Alembic |
+| **AI and automation** | LangChain, LangGraph, n8n, RAG, embeddings |
 
-| 🔐 [QrypTalk — Quantum ML Secure Messaging](https://github.com/Rohit-bukke/Android-App-Qryptalk) | 🧬 [SymptoSense AI](https://github.com/Rohit-bukke/SymptoSense-AI) |
-|---|---|
-| **🏆 Winner — Amaravati Quantum Valley Hackathon 2025** <br> 4-qubit Variational Quantum Classifier for intercept-resend detection (91.47% confidence), with SHA-256 key distillation. | **Medical RAG for symptom-based prediction** <br> Intelligent retrieval system mapping symptoms to likely conditions using a RAG-driven medical knowledge base. |
-| `Quantum ML` `BB84` `QRNG` `FastAPI` | `RAG` `NLP` `TypeScript` |
+## Featured Projects
 
-<p align="center"><em>See <a href="https://github.com/Rohit-bukke?tab=repositories">all repositories →</a></em></p>
+**SchoolOS** — Multi-tenant educational SaaS platform built at ZestBotz Solutions.
+`FastAPI` `React` `TypeScript` `PostgreSQL` `Redis` `Celery` `Docker`
 
----
+**ZestHR** — Django-based HRMS with attendance, leave management, and payroll automation, built at ZestBotz Solutions.
+`Django` `Python` `PDF generation`
 
-## 🎓 Education
+**[Medical Knowledge Retrieval Engine](https://github.com/Rohit-bukke/Medical-Knowledge-Retrieval-Engine-with-FastAPI)** — RAG pipeline with Qdrant vector search and LLM reranking, exposed through FastAPI services.
+`Python` `FastAPI` `Qdrant` `RAG`
 
-| ![Education](https://img.shields.io/badge/🎓_B.Tech_CSE-1949e6?style=for-the-badge) |
-|---|
-| **RGUKT, RK Valley** — Integrated B.Tech, Computer Science & Engineering <br> `2024 – Present` · CGPA: **8.48/10** |
+**[Real-Time Voice Q&A Assistant](https://github.com/Rohit-bukke/voice-qa-assistant)** — Streaming pipeline combining voice activity detection, Whisper speech recognition, and LLM inference over WebSockets.
+`Whisper` `LangChain` `Ollama` `FastAPI`
 
----
+**[QrypTalk](https://github.com/Rohit-bukke/Android-App-Qryptalk)** — Quantum ML secure messaging with a 4-qubit Variational Quantum Classifier for intercept-resend detection. Winner, Amaravati Quantum Valley Hackathon 2025.
+`Python` `FastAPI` `Quantum ML` `WebSockets`
 
-## 🏆 Certifications & Achievements
+## Recognition
 
-- 🥇 **Winner — Amaravati Quantum Valley Hackathon 2025**
-- 🏅 **Oracle Agentic AI Certified Foundations Associate**
-- ⚛️ **IBM Qiskit Advocate** — IBM Quantum Developers Member
-- 💻 **170+ DSA problems solved** on LeetCode & GeeksforGeeks
+- Winner — Amaravati Quantum Valley Hackathon 2025
+- Oracle Agentic AI Certified Foundations Associate
+- IBM Qiskit Advocate
+- 170+ DSA problems solved on LeetCode and GeeksforGeeks
 
----
+## Connect
 
-## 🔭 Currently Exploring
-
-<img src="https://img.shields.io/badge/Databricks-1949e6?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-1949e6?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure-1949e6?style=for-the-badge&logoColor=white" />
-
----
-
-## 📫 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rohit-marthanda-naik/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:bukkerohithmarthandanaik@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/rohit_marthanda_naik/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/rohitmarthandanaik"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-</p>
-
-<p align="center"><em>Open to ML / AI Engineering internships — always happy to talk RAG, LLMs, agents, or quantum ML. 👋</em></p>
-
-[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0a2a6b,100:1949e6&height=100&section=footer)](https://github.com/Rohit-bukke)
+[LinkedIn](https://www.linkedin.com/in/rohit-marthanda-naik/) · [Email](mailto:bukkerohithmarthandanaik@gmail.com) · [LeetCode](https://leetcode.com/u/rohit_marthanda_naik/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/rohitmarthandanaik)
