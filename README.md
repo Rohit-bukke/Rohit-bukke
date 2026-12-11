@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rohit-marthanda-naik/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:bukkerohithmarthandanaik@gmail.com"><img src="https://img.shields.io/badge/Email-0969da?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/rohit_marthanda_naik/"><img src="https://img.shields.io/badge/LeetCode-0969da?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  
 </p>
 
 ---
