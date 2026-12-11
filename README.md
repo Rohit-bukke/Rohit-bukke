@@ -16,8 +16,6 @@
 
 Forward Deployed Engineer Intern building production multi-tenant SaaS platforms, backend systems, and multi-agent AI applications. I work across system architecture, full-stack development, RAG/MCP pipelines, and stakeholder-driven product delivery.
 
-B.Tech in Computer Science and Engineering (2024 – 2028) with a Minor in Quantum Technologies (2025 – 2027) at RGUKT RK Valley — CGPA 8.48/10.
-
 ## Experience
 
 **Forward Deployed Engineer Intern — ZestBotz Solutions**
